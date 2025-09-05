@@ -49,6 +49,7 @@ namespace LojaApi.Repositorios
             usuarioPorId.Id = usuario.Id;
             usuarioPorId.Nome = usuario.Nome;
             usuarioPorId.Email = usuario.Email;
+            usuarioPorId.Senha = usuario.Senha;
             usuarioPorId.DataNascimento = usuario.DataNascimento;
 
 

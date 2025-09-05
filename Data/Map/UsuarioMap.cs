@@ -11,6 +11,7 @@ namespace LojaApi.Data.Map
             builder.Property(x => x.Id).ValueGeneratedOnAdd();
             builder.Property(x => x.Nome).IsRequired().HasMaxLength(255);
             builder.Property(x => x.Email).IsRequired();
+            builder.Property(x => x.Senha).IsRequired();
             builder.Property(x => x.DataNascimento).IsRequired();
 
         }
